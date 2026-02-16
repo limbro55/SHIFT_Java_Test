@@ -85,7 +85,7 @@ public class Project {
         return files;
     }
 
-    // ======== ОБРАБОТКА ФАЙЛА ========
+
     private static void processFile(String fileName) {
         try (BufferedReader reader = new BufferedReader(new FileReader(fileName))) {
             String line;
@@ -99,7 +99,7 @@ public class Project {
         }
     }
 
-    // ======== ОПРЕДЕЛЕНИЕ ТИПА ========
+
     private static void detectAndProcess(String line) {
         if (tryInteger(line)) return;
         if (tryFloat(line)) return;
@@ -142,7 +142,7 @@ public class Project {
         stringMaxLen = Math.max(stringMaxLen, len);
     }
 
-    // ======== ЗАПИСЬ В ФАЙЛЫ ========
+
     private static void writeInteger(String value) {
         try {
             if (intWriter == null)
@@ -191,7 +191,7 @@ public class Project {
         try { if (stringWriter != null) stringWriter.close(); } catch (IOException ignored) {}
     }
 
-    // ======== СТАТИСТИКА ========
+
     private static void printStatistics() {
 
         if (!shortStats && !fullStats) return;
